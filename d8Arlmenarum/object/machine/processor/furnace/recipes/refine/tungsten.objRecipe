@@ -1,0 +1,12 @@
+{
+  "input" : [
+    { "item" : "tungstenore", "count" : 2 }
+  ],
+  "resourceInput" : [
+    { "resource" : "heat", "count" : 200, "notConsumed" : true}
+  ], 
+  "duration" : 1,
+  "output" : { "item" : "tungstenbar", "count" : 1 },
+  "groups" : [ "processor_craftingfurnace", "processor_refine", "processor_all" ],
+  "priority" : 0
+}

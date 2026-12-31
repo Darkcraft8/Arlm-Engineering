@@ -1,0 +1,14 @@
+{
+  "author" : "Darkcraft8",
+  "description" : "Add machines and mechanics to eleviate some of the resources collection.",
+  "recommendedClient" : "any",
+  "friendlyName" : "Arlmenarum | Engineering",
+  "name" : "d8Arlmenarum_Engineering",
+  "priority" : 9000,
+  "include" : [],
+  "require" : ["d8_sharedFiles"],
+  "contributor" : ["Darkcraft8"],
+  "tags" : "Miscellaneous|Dungeons|Mechanics",
+  "version" : "0.0.1",
+  "scripts": {}
+}

@@ -1,0 +1,7 @@
+{
+    "refinedaegisalt" : "/d8Arlmenarum/object/machine/processor/furnace/recipes/refine/aegisalt.objRecipe",
+    "refinedferozium" : "/d8Arlmenarum/object/machine/processor/furnace/recipes/refine/ferozium.objRecipe",
+    "refinedviolium" : "/d8Arlmenarum/object/machine/processor/furnace/recipes/refine/violium.objRecipe",
+
+    "solariumstar" : "/d8Arlmenarum/object/machine/processor/furnace/recipes/refine/solarium.objRecipe"
+}

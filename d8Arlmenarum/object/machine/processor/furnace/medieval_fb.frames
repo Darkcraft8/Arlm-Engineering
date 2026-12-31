@@ -1,0 +1,14 @@
+{
+  "frameGrid" : {
+    "size" : [24, 32],
+    "dimensions" : [5, 1],
+    "names" : [
+      [ "1default", "2default", "3default", "4default", "5default"]
+
+    ]
+  },
+
+  "aliases" : {
+    "default.default" : "1default"
+  }
+}

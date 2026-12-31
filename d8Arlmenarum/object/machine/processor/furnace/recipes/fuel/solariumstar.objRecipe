@@ -1,0 +1,15 @@
+{
+  "input" : [
+    { "item" : "solariumstar", "count" : 1 }
+  ],
+
+  "resourceInput" : [],
+  "resourceOverfill" : true,
+  "resourceOutput" : [
+    { "resource" : "heat", "count" : 1000 }
+  ],
+
+  "duration" : 0.1,
+  "groups" : [ "processor_craftingfurnace", "processor_refine", "processor_all" ],
+  "priority" : -1
+}

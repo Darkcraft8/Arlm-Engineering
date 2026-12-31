@@ -1,0 +1,83 @@
+{
+  "objectName" : "arlmEngi_generic_rotation_dynamo",
+  "colonyTags" : [],
+  "printable" : false,
+  "rarity" : "Uncommon",
+  "description" : "Convert torque into power.",
+  "shortdescription" : "Rotation Dynamo",
+  "category" : "crafting",
+  "price" : 15,
+
+  "tooltipFields" : {
+    "rarityLabel" : "^green;Uncommon"
+  },
+
+  "breakDropOptions" : [],
+  
+  "apexDescription" : "replace me",
+  "avianDescription" : "replace me",
+  "floranDescription" : "replace me",
+  "glitchDescription" : "replace me",
+  "humanDescription" : "replace me",
+  "hylotlDescription" : "replace me",
+  "novakidDescription" : "replace me",
+
+  "inventoryIcon" : "/objects/generic/perfectlygenericitem/perfectlygenericitemicon.png?hueshift=80",
+  "orientations" : [
+    {
+      "imageLayers" : [ { "image" : "generic.png" } ],
+      "imagePosition" : [-16, 0],
+
+      "direction" : "left",
+      "flipImages" : true,
+
+      "spaces" : [ [-1, 0], [0, 0] ],
+      "anchors" : [ "bottom" ]
+    },
+    {
+      "imageLayers" : [ { "image" : "generic.png" } ],
+      "imagePosition" : [-16, 0],
+
+      "direction" : "right",
+
+      "spaces" : [ [-1, 0], [0, 0] ],
+      "anchors" : [ "bottom" ]
+    }
+  ],
+  
+  "objectType" : "container",
+  "openSounds" : [ "/sfx/objects/chest_medium_open.ogg" ],
+  "closeSounds" : [ "/sfx/objects/chest_medium_close.ogg" ],
+  "slotCount" : 1,
+  "uiConfig" : "/interface/chests/chest<slots>.config",
+  "frameCooldown" : 5,
+  "autoCloseCooldown" : 3600,
+  
+  "scripts" : ["/d8Arlmenarum/object/machine/script/dynamo.lua"],
+
+  "keepInventory" : true,
+  "recipesList" : [
+    {
+      "shortdescription" : "Torque 2 Power : 60 -> 1",
+      "input" : [
+      ],
+      "resourceInput" : [
+        { "resource" : "torque", "count" : 60, "op" : ">=" }
+      ], 
+      "duration" : 1,
+      "output" : [],
+      "resourceOutput" : [
+        { "resource" : "power", "count" : 1, "op" : ">=" }
+      ], 
+      "groups" : [ "dynamo_torque2power" ],
+      "priority" : 1
+    }
+  ],
+  "resources" : {
+    "power" : {
+      "min" : 0,
+      "max" : 1000
+    },
+    "torque" : {}
+  }
+}

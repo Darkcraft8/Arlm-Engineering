@@ -1,0 +1,12 @@
+{
+  "input" : [
+    { "item" : "coalore", "count" : 1 }
+  ],
+  "resourceInput" : [],
+  "duration" : 0.1,
+  "resourceOutput" : [
+    { "resource" : "heat", "count" : 10 }
+  ],
+  "groups" : [ "processor_craftingfurnace", "processor_refine", "processor_all" ],
+  "priority" : -1
+}
