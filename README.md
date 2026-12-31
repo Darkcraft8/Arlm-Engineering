@@ -8,7 +8,7 @@ A bundle of script that implement a behavior/state machine for activeItem
 
 #### Requirement <a name="Required"></a>
 
-  - None
+  - [D8Shared : Machinery][D8SharedMachinery]
 
 ---
 
@@ -28,4 +28,5 @@ A bundle of script that implement a behavior/state machine for activeItem
 [DocumentationInfo]: <_doc> 'Click to access documentation'
 [ModCompatibilityInfo]: <_doc/compact.md> 'Click to access documentation'
 
+[D8SharedMachinery]: <https://github.com/Darkcraft8/D8Shared-Machinery/tree/main> 'Github Repository'
 [TBA]: <README.md> 'TBA'
