@@ -6,9 +6,9 @@
   "name" : "d8Arlmenarum_Engineering",
   "priority" : 9000,
   "include" : [],
-  "require" : ["d8_sharedFiles"],
+  "require" : ["d8_sharedFiles_machinery"],
   "contributor" : ["Darkcraft8"],
   "tags" : "Miscellaneous|Dungeons|Mechanics",
-  "version" : "0.0.1",
+  "version" : "AV1.0.0",
   "scripts": {}
 }

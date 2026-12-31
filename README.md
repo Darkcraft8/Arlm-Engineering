@@ -1,4 +1,4 @@
-# Arlm : Engineering
+# Arlm : Engineering | Version : Alpha V1.0.0
 A bundle of script that implement a behavior/state machine for activeItem
 
 ### Table of Content
