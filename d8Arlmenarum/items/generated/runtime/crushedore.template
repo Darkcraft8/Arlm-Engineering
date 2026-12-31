@@ -1,0 +1,6 @@
+{
+    "shortdescription" : "<shortdescription> Dust",
+    "itemName" : "<itemName>",
+    "description" : "<description> ^green;Crushed for a greater yield^reset;",
+    "inventoryIcon" : "<inventoryIcon>?scalebicubic=6?blendmult=/items/generic/other/mysteriousashes.png;-32;-32?crop;32;32;48;48"
+}

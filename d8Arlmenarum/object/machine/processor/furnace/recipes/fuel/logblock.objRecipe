@@ -1,0 +1,12 @@
+{
+  "input" : [
+    { "item" : "logblock", "count" : 1 }
+  ],
+  "resourceInput" : [],
+  "duration" : 0.1,
+  "resourceOutput" : [
+    { "resource" : "heat", "count" : 5 }
+  ],
+  "groups" : [ "processor_craftingfurnace", "processor_refine", "processor_all" ],
+  "priority" : -1
+}

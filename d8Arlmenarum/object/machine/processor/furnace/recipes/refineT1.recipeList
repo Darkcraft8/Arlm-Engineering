@@ -1,0 +1,7 @@
+{
+    "copperbar" : "/d8Arlmenarum/object/machine/processor/furnace/recipes/refine/copper.objRecipe",
+    "ironbar" : "/d8Arlmenarum/object/machine/processor/furnace/recipes/refine/iron.objRecipe",
+    "silverbar" : "/d8Arlmenarum/object/machine/processor/furnace/recipes/refine/silver.objRecipe",
+    "goldbar" : "/d8Arlmenarum/object/machine/processor/furnace/recipes/refine/gold.objRecipe",
+    "tungstenbar" : "/d8Arlmenarum/object/machine/processor/furnace/recipes/refine/tungsten.objRecipe"
+}

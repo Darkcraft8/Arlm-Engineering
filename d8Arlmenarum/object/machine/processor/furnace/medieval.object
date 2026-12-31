@@ -1,0 +1,89 @@
+{
+  "objectName" : "arlmEngi_medieval_furnace",
+  "shortdescription" : "^cyan;Bloomery^reset;",
+  "description" : "Fuel with solid-fuel to refine ores. \n^green;Compact Machine\n^gray;Tier [1-2]^reset;",
+  "category" : "processor",
+  "rarity" : "common",
+  "colonyTags" : ["medieval"],
+  "printable" : false,
+  "price" : 15,
+
+  "tooltipFields" : {
+    "rarityLabel" : "Basic"
+  },
+
+  "breakDropOptions" : [],
+  
+  "apexDescription" : "A bloomery, good to make some steel in a pinch.",
+  "avianDescription" : "replace me",
+  "floranDescription" : "replace me",
+  "glitchDescription" : "replace me",
+  "humanDescription" : "replace me",
+  "hylotlDescription" : "replace me",
+  "novakidDescription" : "replace me",
+
+  "inventoryIcon" : "medieval_icon.png",
+  "orientations" : [
+    {
+      "imageLayers" : [ { "image" : "medieval_norm.png:<color>" } ],
+      "imagePosition" : [-11, 0],
+
+      "direction" : "left",
+      "flipImages" : true,
+
+      "spaces" : [
+        [-1, 3], [0, 3], [1, 3],
+        [-1, 2], [0, 2], [1, 2],
+        [-1, 1], [0, 1], [1, 1],
+        [-1, 0], [0, 0], [1, 0]
+      ],
+      "anchors" : [ "bottom" ]
+    },
+    {
+      "imageLayers" : [ { "image" : "medieval_norm.png:<color>" } ],
+      "imagePosition" : [-11, 0],
+
+      "direction" : "right",
+
+      "spaces" : [
+        [-1, 3], [0, 3], [1, 3],
+        [-1, 2], [0, 2], [1, 2],
+        [-1, 1], [0, 1], [1, 1],
+        [-1, 0], [0, 0], [1, 0]
+      ],
+      "anchors" : [ "bottom" ]
+    }
+  ],
+  "placementImage" : "medieval_norm.png:default",
+  "placementImagePosition" : [-8, 0],
+  "animation" : "medieval.animation",
+  "animationPosition" : [4, 17],
+  
+  "objectType" : "container",
+  "openSounds" : [ "/assetmissing.wav" ],
+  "closeSounds" : [ "/assetmissing.wav" ],
+  "slotCount" : 6,
+  "uiConfig" : "/d8Arlmenarum/interfaces/processor/bloomery/bloomery.config",
+  "frameCooldown" : 5,
+  "autoCloseCooldown" : 3600,
+
+  "scripts" : ["/d8Arlmenarum/object/machine/processor/furnace/main.lua"],
+  "keepInventory" : true,
+  "recipesList" : [
+    "/d8Arlmenarum/object/machine/processor/furnace/recipes/fuel.recipeList",
+    "/d8Arlmenarum/object/machine/processor/furnace/recipes/refineT1.recipeList"
+  ],
+
+  "level" : 1,
+  "speedMul" : 1,
+  "inputSlot" : [1,2],
+  "outputSlot" : [3,4,5,6],
+  "resources" : {
+    "heat" : {
+      "min" : 0,
+      "max" : 100
+    }
+  },
+
+  "builder" : "/d8Arlmenarum/items/buildscripts/buildprocessor.lua"
+}

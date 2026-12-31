@@ -1,0 +1,14 @@
+{
+  "input" : [
+    { "item" : "copperore", "count" : 2 }
+  ],
+  "output" : { "item" : "copperbar", "count" : 1 },
+  
+  "resourceInput" : [
+    { "resource" : "heat", "count" : 5, "notConsumed" : true}
+  ], 
+
+  "duration" : 1,
+  "groups" : [ "processor_craftingfurnace", "processor_refine", "processor_all" ],
+  "priority" : 0
+}

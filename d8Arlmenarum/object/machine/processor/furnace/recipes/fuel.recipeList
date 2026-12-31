@@ -1,0 +1,5 @@
+{
+    "coal" : "/d8Arlmenarum/object/machine/processor/furnace/recipes/fuel/coal.objRecipe",
+    "logblock" : "/d8Arlmenarum/object/machine/processor/furnace/recipes/fuel/logblock.objRecipe",
+    "solariumstar" : "/d8Arlmenarum/object/machine/processor/furnace/recipes/fuel/solariumstar.objRecipe"
+}

@@ -1,0 +1,128 @@
+{
+  "animatedParts" : {
+    "stateTypes" : {
+      "activity" : {
+        "default" : "idle",
+        "states" : {
+          "idle" : {
+            "frames" : 1,
+            "cycle" : 0.5,
+            "mode" : "loop",
+            "properties" : {
+              "lightsOff" : ["fireglow"],
+              "particleEmittersOff" : ["smoke"]
+            }
+          },
+          "work" : {
+            "frames" : 5,
+            "cycle" : 1,
+            "mode" : "loop",
+            "properties" : {
+              "lightsOn" : [ "fireglow" ],
+              "particleEmittersOn" : ["smoke"],
+              "persistentSound" : "/sfx/objects/campfire.ogg",
+              "persistentSoundRangeMultiplier" : 0.5
+            }
+          }
+        }
+      }
+    },
+
+    "parts" : {
+      "normal" : {
+        "properties" : {
+          "centered" : true
+        },
+        "partStates" : {
+          "activity" : {
+            "idle" : {
+              "properties" : {
+                "image" : "medieval_norm.png:<color>"
+              }
+            },
+
+            "work" : {
+              "properties" : {
+                "image" : "medieval_norm.png:<color>"
+              }
+            }
+          }
+        }
+      },
+
+      "fire" : {
+        "properties" : {
+          "zLevel" : 1,
+          "centered" : true,
+          "fullbright" : true
+        },
+        "partStates" : {
+          "activity" : {
+            "idle" : {},
+
+            "work" : {
+              "properties" : {
+                "image" : "medieval_fb.png:<frame><color>"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+
+  "sounds" : {
+    "fanfare" : ["/sfx/cinematics/mission_unlock_event.ogg"],
+    "fanfare2" : ["/sfx/cinematics/license_acquired_event.ogg"]
+  },
+
+  "lights" : {
+    "fireglow" : {
+      "active" : false,
+      "position" : [0, 0],
+      "color" : [153, 128, 92],
+      "flickerPeriod" : 0.8,
+      "flickerMinIntensity" : 0.95,
+      "flickerMaxIntensity" : 1,
+      "flickerPeriodVariance" : 0.075,
+      "flickerIntensityVariance" : 0.025
+    }
+  },
+  
+  "particleEmitters" : {
+    "dust" : {
+      "emissionRate" : 0.0,
+      "burstCount"  : 10,
+      "offsetRegion" : [-2, -2, 2, 2],
+      "particles" : [{ "particle" : "dust2"}]
+    },
+    "smoke" : {
+      "active" : true,
+      "emissionRate" : 4.0,
+      "burstCount"  : 10,
+
+      "particles" : [
+        {
+          "particle" : {
+            "type" : "animated",
+            "animation" : "/animations/dust3/dust3.animation",
+            "size" : 1.5,
+            "color" : [175, 175, 175, 255],
+            "destructionAction" : "fade",
+            "destructionTime" : 3,
+            "initialVelocity" : [1, 2],
+            "timeToLive" : 4,
+            "layer" : "back",
+            "position" : [0, 2.25],
+            "collidesForeground" : true,
+            "variance" : {
+              "rotation" : 90,
+              "initialVelocity" : [1.5, 0.5],
+              "position" : [0.5, 0]
+            }
+          }
+        }
+      ]
+    }
+  }
+}
